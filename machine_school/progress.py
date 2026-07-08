@@ -64,6 +64,41 @@ def _points(profile: dict[str, Any]) -> dict[str, int]:
     return points
 
 
+def validate_profile_dimensions(profile: dict[str, Any]) -> list[str]:
+    """Return validation errors for the profile dimension map.
+
+    The scorer remains tolerant so internal tools can score partial data. The
+    public CLI uses this stricter check to keep Machine Profile files complete
+    and aligned with the published dimensions.
+    """
+
+    raw_dimensions = profile.get("dimensions")
+    if not isinstance(raw_dimensions, dict):
+        return ["dimensions must be an object"]
+
+    known_dimensions = set(DIMENSIONS)
+    errors: list[str] = []
+
+    missing = [dimension for dimension in DIMENSIONS if dimension not in raw_dimensions]
+    unknown = sorted(str(dimension) for dimension in raw_dimensions if dimension not in known_dimensions)
+
+    if missing:
+        errors.append("missing dimensions: " + ", ".join(missing))
+
+    if unknown:
+        errors.append("unknown dimensions: " + ", ".join(unknown))
+
+    for dimension, value in raw_dimensions.items():
+        if dimension not in known_dimensions:
+            continue
+        if isinstance(value, bool) or not isinstance(value, int):
+            errors.append(f"{dimension}: points must be an integer")
+        elif value < 0:
+            errors.append(f"{dimension}: points must be greater than or equal to 0")
+
+    return errors
+
+
 def suggest_rank(total_points: int, proof_count: int, capstone_count: int) -> str:
     """Return the highest rank supported by the supplied evidence counts."""
 

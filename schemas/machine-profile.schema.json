@@ -32,9 +32,34 @@
     },
     "dimensions": {
       "type": "object",
-      "additionalProperties": {
-        "type": "integer",
-        "minimum": 0
+      "required": [
+        "Logic and Mathematics",
+        "Programming",
+        "Linux and Operating Systems",
+        "C, C++, and Assembly",
+        "Computer Architecture",
+        "Networks and Protocols",
+        "Signals and RF",
+        "Security and Verification",
+        "Simulation and Numerical Credibility",
+        "Research and Technical Writing",
+        "Toolmaking and Automation",
+        "Teaching and Review"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "Logic and Mathematics": { "type": "integer", "minimum": 0 },
+        "Programming": { "type": "integer", "minimum": 0 },
+        "Linux and Operating Systems": { "type": "integer", "minimum": 0 },
+        "C, C++, and Assembly": { "type": "integer", "minimum": 0 },
+        "Computer Architecture": { "type": "integer", "minimum": 0 },
+        "Networks and Protocols": { "type": "integer", "minimum": 0 },
+        "Signals and RF": { "type": "integer", "minimum": 0 },
+        "Security and Verification": { "type": "integer", "minimum": 0 },
+        "Simulation and Numerical Credibility": { "type": "integer", "minimum": 0 },
+        "Research and Technical Writing": { "type": "integer", "minimum": 0 },
+        "Toolmaking and Automation": { "type": "integer", "minimum": 0 },
+        "Teaching and Review": { "type": "integer", "minimum": 0 }
       }
     },
     "proofs": {

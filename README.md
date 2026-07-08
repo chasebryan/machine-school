@@ -50,6 +50,8 @@ Then open the local MkDocs site printed by the command.
 
 ```bash
 python tools/score_profile.py examples/machine-profile.example.json
+python tools/score_profile.py --json examples/machine-profile.example.json
+python tools/score_profile.py --markdown examples/machine-profile.example.json
 ```
 
 ## License

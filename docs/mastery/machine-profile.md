@@ -24,4 +24,17 @@ Use the template in:
 templates/machine-profile.md
 ```
 
-Later passes should add a machine-readable schema and validator.
+The machine-readable example and schema live in:
+
+```text
+examples/machine-profile.example.json
+schemas/machine-profile.schema.json
+```
+
+Score and validate the example locally:
+
+```bash
+python tools/score_profile.py examples/machine-profile.example.json
+python tools/score_profile.py --json examples/machine-profile.example.json
+python tools/score_profile.py --markdown examples/machine-profile.example.json
+```

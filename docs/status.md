@@ -12,7 +12,7 @@ Machine School is not an accredited university and does not grant degrees. Progr
 - Course catalog and track structure.
 - Mastery dimensions, ranks, proofs, and assessment rubric.
 - Machine Profile JSON schema and example profile.
-- Python helper for scoring a profile.
+- Python helper for scoring a profile with text, JSON, and Markdown output.
 - Templates for proof reports, capstones, profiles, and course proposals.
 
 ## Still skeleton-only
@@ -20,7 +20,7 @@ Machine School is not an accredited university and does not grant degrees. Progr
 - Most course lessons and labs need complete learner-ready drafts.
 - Review workflow is documented but not yet supported by a platform.
 - Leaderboards and public proof galleries are future features.
-- Machine Profile validation is still local tooling, not a hosted service.
+- Machine Profile validation is still local CLI tooling, not a hosted service.
 - Certificates, if added later, must remain clearly non-accredited.
 
 ## What a beginner can do today
@@ -41,7 +41,7 @@ python tools/score_profile.py examples/machine-profile.example.json
 - Finish Linux Foundations as the first complete draft course.
 - Build out C Foundations with safe local programming labs.
 - Add proof examples for beginner submissions.
-- Add stricter profile validation and clearer scorer output.
+- Add more proof examples and profile review guidance.
 - Add review checklists for course maintainers.
 
 ## Report problems
