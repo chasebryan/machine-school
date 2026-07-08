@@ -17,6 +17,8 @@ Included:
 - contribution workflow,
 - GitHub Pages deployment.
 
+Current focus: deployment readiness, public status clarity, and enough first-course material for real learner trials.
+
 ## Pass 2: First complete course path
 
 Goal: make the first zero-to-operator path usable.
@@ -30,6 +32,8 @@ Focus:
 - create rubrics for course completion,
 - add a machine profile validator.
 
+The first Pass 2 priority is Linux Foundations. C Foundations starts after Linux has a strong draft structure.
+
 ## Pass 3: Platform layer
 
 Goal: turn static profiles into an actual learner dashboard.
@@ -42,6 +46,8 @@ Focus:
 - Hall of Proofs,
 - optional leaderboard,
 - review queue.
+
+This pass must preserve the claim boundary: Machine School can show evidence and completion status, but it does not grant degrees or academic credit.
 
 ## Pass 4: Grandmaster trials
 

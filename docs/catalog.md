@@ -1,13 +1,13 @@
 # Catalog
 
-This is the Pass 1 catalog. Courses are currently skeletons with goals, proof expectations, dimension rewards, and capstone direction.
+This is the working Machine School catalog. Course status is intentionally explicit so learners can tell the difference between usable drafts and placeholders.
 
 ## Core foundations
 
 | Course | Primary purpose | Status |
 | --- | --- | --- |
-| Linux Foundations | Terminal, filesystem, permissions, processes, packages | Pass 1 skeleton |
-| C Foundations | Memory, pointers, files, build tools, CLI programs | Pass 1 skeleton |
+| Linux Foundations | Terminal, filesystem, permissions, processes, packages | Draft in progress |
+| C Foundations | Memory, pointers, files, build tools, CLI programs | Draft structure in progress |
 | Discrete Math for Computing | Logic, sets, functions, proofs, graphs | Pass 1 skeleton |
 | Computer Systems I | Data representation, architecture, processes, memory | Pass 1 skeleton |
 | Technical Writing for Machines | Clear reports, reproducibility, diagrams, claims | Pass 1 skeleton |
@@ -26,3 +26,7 @@ This is the Pass 1 catalog. Courses are currently skeletons with goals, proof ex
 - **Draft:** lessons and labs exist but need review.
 - **Beta:** usable by learners, review still expected.
 - **Stable:** reviewed, reproducible, and aligned with the mastery system.
+
+## Recommended starting point
+
+Start with [Linux Foundations](courses/linux-foundations/index.md). It is the first course being expanded from skeleton into a learner-ready draft.

@@ -30,6 +30,7 @@ plugins:
 nav:
   - Home: index.md
   - Getting Started: getting-started.md
+  - Status: status.md
   - Catalog: catalog.md
   - Deployment: deployment.md
   - Manifesto: manifesto.md
