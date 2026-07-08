@@ -54,7 +54,28 @@ nav:
       - Technical Research: tracks/technical-research.md
   - Courses:
       - Overview: courses/index.md
-      - Linux Foundations: courses/linux-foundations/index.md
+      - Linux Foundations:
+          - Overview: courses/linux-foundations/index.md
+          - Setup: courses/linux-foundations/setup.md
+          - Lessons:
+              - Terminal Orientation: courses/linux-foundations/lessons/01-terminal.md
+              - Files and Directories: courses/linux-foundations/lessons/02-filesystem.md
+              - Text Files and Streams: courses/linux-foundations/lessons/03-text-streams.md
+              - Permissions and Ownership: courses/linux-foundations/lessons/04-permissions.md
+              - Processes and Signals: courses/linux-foundations/lessons/05-processes.md
+              - Packages and Environments: courses/linux-foundations/lessons/06-packages.md
+              - Shell Scripting: courses/linux-foundations/lessons/07-shell-scripting.md
+              - Git Basics: courses/linux-foundations/lessons/08-git-basics.md
+          - Labs:
+              - Terminal Transcript: courses/linux-foundations/labs/01-terminal-transcript.md
+              - Filesystem Map: courses/linux-foundations/labs/02-filesystem-map.md
+              - Stream Pipeline: courses/linux-foundations/labs/03-stream-pipeline.md
+              - Permissions Report: courses/linux-foundations/labs/04-permissions-report.md
+              - Process Inspection: courses/linux-foundations/labs/05-process-inspection.md
+              - Package Inventory: courses/linux-foundations/labs/06-package-inventory.md
+              - Workstation Audit Script: courses/linux-foundations/labs/07-workstation-audit-script.md
+          - Capstone: courses/linux-foundations/capstone.md
+          - Rubric: courses/linux-foundations/rubric.md
       - C Foundations: courses/c-foundations/index.md
       - Computer Systems I: courses/computer-systems-i/index.md
       - Discrete Math for Computing: courses/discrete-math-for-computing/index.md
