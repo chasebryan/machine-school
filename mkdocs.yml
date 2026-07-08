@@ -60,6 +60,9 @@ nav:
       - Signals and RF Lab I: courses/signals-rf-lab-i/index.md
       - Simulation Credibility I: courses/simulation-credibility-i/index.md
       - Technical Writing for Machines: courses/technical-writing-for-machines/index.md
+  - Platform:
+      - Overview: platform/index.md
+      - Data Model: platform/data-model.md
   - Contribute:
       - Overview: contribute/index.md
       - Course Style: contribute/course-style.md

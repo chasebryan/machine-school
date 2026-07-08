@@ -1,0 +1,9 @@
+[project]
+name = "machine-school"
+version = "0.1.0"
+description = "Open courseware and mastery profile tooling for Machine School."
+requires-python = ">=3.10"
+license = { text = "Apache-2.0 for code; CC-BY-SA-4.0 for courseware" }
+
+[tool.black]
+line-length = 100

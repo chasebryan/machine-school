@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://school.nosuchmachine.net/schemas/machine-profile.schema.json",
+  "title": "Machine School Profile",
+  "type": "object",
+  "required": ["handle", "rank", "dimensions", "proofs", "capstones"],
+  "properties": {
+    "handle": {
+      "type": "string"
+    },
+    "rank": {
+      "type": "string",
+      "enum": [
+        "Null",
+        "Spark",
+        "Apprentice",
+        "Operator",
+        "Mechanist",
+        "Builder",
+        "Engineer",
+        "Systems Adept",
+        "Architect",
+        "Master",
+        "Grandmaster"
+      ]
+    },
+    "current_track": {
+      "type": "string"
+    },
+    "current_course": {
+      "type": "string"
+    },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "proofs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "course_or_track", "url"],
+        "properties": {
+          "title": { "type": "string" },
+          "course_or_track": { "type": "string" },
+          "url": { "type": "string" },
+          "status": { "type": "string" }
+        }
+      }
+    },
+    "capstones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "track", "url"],
+        "properties": {
+          "title": { "type": "string" },
+          "track": { "type": "string" },
+          "url": { "type": "string" },
+          "status": { "type": "string" }
+        }
+      }
+    }
+  }
+}

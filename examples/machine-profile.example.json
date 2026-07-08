@@ -1,0 +1,59 @@
+{
+  "handle": "example-learner",
+  "rank": "Operator",
+  "current_track": "Core Foundations",
+  "current_course": "C Foundations",
+  "dimensions": {
+    "Logic and Mathematics": 8,
+    "Programming": 18,
+    "Linux and Operating Systems": 14,
+    "C, C++, and Assembly": 9,
+    "Computer Architecture": 4,
+    "Networks and Protocols": 0,
+    "Signals and RF": 0,
+    "Security and Verification": 3,
+    "Simulation and Numerical Credibility": 2,
+    "Research and Technical Writing": 12,
+    "Toolmaking and Automation": 10,
+    "Teaching and Review": 0
+  },
+  "proofs": [
+    {
+      "title": "Workstation audit script",
+      "course_or_track": "Linux Foundations",
+      "url": "https://github.com/example/machine-school-profile/proofs/linux/workstation-audit.md",
+      "status": "self-reviewed"
+    },
+    {
+      "title": "Hex dumper",
+      "course_or_track": "C Foundations",
+      "url": "https://github.com/example/machine-school-profile/proofs/c/hex-dumper.md",
+      "status": "self-reviewed"
+    },
+    {
+      "title": "Truth table proof",
+      "course_or_track": "Discrete Math for Computing",
+      "url": "https://github.com/example/machine-school-profile/proofs/math/truth-table.md",
+      "status": "self-reviewed"
+    },
+    {
+      "title": "Integer representation note",
+      "course_or_track": "Computer Systems I",
+      "url": "https://github.com/example/machine-school-profile/proofs/systems/integer-representation.md",
+      "status": "self-reviewed"
+    },
+    {
+      "title": "Shell automation task",
+      "course_or_track": "Linux Foundations",
+      "url": "https://github.com/example/machine-school-profile/proofs/linux/shell-automation.md",
+      "status": "self-reviewed"
+    },
+    {
+      "title": "Technical lab report",
+      "course_or_track": "Technical Writing for Machines",
+      "url": "https://github.com/example/machine-school-profile/proofs/writing/lab-report.md",
+      "status": "self-reviewed"
+    }
+  ],
+  "capstones": []
+}

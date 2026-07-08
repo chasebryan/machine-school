@@ -14,6 +14,7 @@ This repository is the source of truth for:
 - the course catalog,
 - the mastery/rank system,
 - proof and capstone templates,
+- profile schemas and scoring helpers,
 - contribution guidelines,
 - Pass 1 planning for the platform.
 
@@ -30,6 +31,7 @@ Pass 1 makes the project usable as a static open-courseware site:
 - Mastery dimensions, rank ladder, proofs, and grandmaster path.
 - Initial track and course skeletons.
 - Templates for machine profiles, proof reports, courses, and capstones.
+- Machine-readable profile schema and simple progress scorer.
 - GitHub Pages deployment workflow.
 - Roadmap issues for the next build passes.
 
@@ -43,6 +45,12 @@ mkdocs serve
 ```
 
 Then open the local MkDocs site printed by the command.
+
+## Score an example profile
+
+```bash
+python tools/score_profile.py examples/machine-profile.example.json
+```
 
 ## License
 
