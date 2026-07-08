@@ -1,0 +1,23 @@
+name: Proof system improvement
+description: Suggest an improvement to ranks, dimensions, rubrics, profiles, or reviews.
+title: "Proof system: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is unclear, unfair, too easy, too hard, or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Which learners, tracks, or dimensions are affected?

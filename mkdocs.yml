@@ -1,0 +1,68 @@
+site_name: Machine School
+site_description: Free open courseware for learning every layer of the machine.
+site_url: https://school.nosuchmachine.net/
+repo_url: https://github.com/chasebryan/machine-school
+repo_name: chasebryan/machine-school
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Catalog: catalog.md
+  - Manifesto: manifesto.md
+  - Mastery:
+      - Overview: mastery/index.md
+      - Ranks: mastery/ranks.md
+      - Dimensions: mastery/dimensions.md
+      - Proofs: mastery/proofs.md
+      - Machine Profile: mastery/machine-profile.md
+      - Rubric: mastery/assessment-rubric.md
+      - Leaderboards: mastery/leaderboards.md
+      - Grandmaster Path: mastery/grandmaster-path.md
+  - Tracks:
+      - Overview: tracks/index.md
+      - Core Foundations: tracks/core-foundations.md
+      - Systems Programming: tracks/systems-programming.md
+      - Linux and Operating Systems: tracks/linux-operating-systems.md
+      - Security and Verification: tracks/security-verification.md
+      - Signals and RF: tracks/signals-rf.md
+      - Simulation: tracks/simulation.md
+      - Technical Research: tracks/technical-research.md
+  - Courses:
+      - Overview: courses/index.md
+      - Linux Foundations: courses/linux-foundations/index.md
+      - C Foundations: courses/c-foundations/index.md
+      - Computer Systems I: courses/computer-systems-i/index.md
+      - Discrete Math for Computing: courses/discrete-math-for-computing/index.md
+      - Security Foundations I: courses/security-foundations-i/index.md
+      - Signals and RF Lab I: courses/signals-rf-lab-i/index.md
+      - Simulation Credibility I: courses/simulation-credibility-i/index.md
+      - Technical Writing for Machines: courses/technical-writing-for-machines/index.md
+  - Contribute:
+      - Overview: contribute/index.md
+      - Course Style: contribute/course-style.md
+  - FAQ: faq.md
+  - Claim Boundary: claim-boundary.md
+  - Roadmap: roadmap.md
