@@ -76,7 +76,26 @@ nav:
               - Workstation Audit Script: courses/linux-foundations/labs/07-workstation-audit-script.md
           - Capstone: courses/linux-foundations/capstone.md
           - Rubric: courses/linux-foundations/rubric.md
-      - C Foundations: courses/c-foundations/index.md
+      - C Foundations:
+          - Overview: courses/c-foundations/index.md
+          - Setup: courses/c-foundations/setup.md
+          - Lessons:
+              - Compilation: courses/c-foundations/lessons/01-compilation.md
+              - Types and Representation: courses/c-foundations/lessons/02-types-representation.md
+              - Pointers and Arrays: courses/c-foundations/lessons/03-pointers-arrays.md
+              - Strings and Buffers: courses/c-foundations/lessons/04-strings-buffers.md
+              - Structs: courses/c-foundations/lessons/05-structs.md
+              - Files: courses/c-foundations/lessons/06-files.md
+              - Error Handling: courses/c-foundations/lessons/07-errors.md
+              - Debugging: courses/c-foundations/lessons/08-debugging.md
+          - Labs:
+              - Hello, Compiler: courses/c-foundations/labs/01-hello-compiler.md
+              - Line Counter: courses/c-foundations/labs/02-line-counter.md
+              - Hex Dumper: courses/c-foundations/labs/03-hex-dumper.md
+              - Binary File Inspector: courses/c-foundations/labs/04-binary-file-inspector.md
+              - Safe Memory Debugging: courses/c-foundations/labs/05-safe-memory-debugging.md
+          - Capstone: courses/c-foundations/capstone.md
+          - Rubric: courses/c-foundations/rubric.md
       - Computer Systems I: courses/computer-systems-i/index.md
       - Discrete Math for Computing: courses/discrete-math-for-computing/index.md
       - Security Foundations I: courses/security-foundations-i/index.md
